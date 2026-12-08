@@ -1,0 +1,47 @@
+$bg: #050608;
+$bg-2: #0a0c10;
+$panel: #101318;
+$panel-2: #161a21;
+$line: rgba(255, 255, 255, 0.08);
+$line-2: rgba(255, 255, 255, 0.16);
+
+$teal: #72d6c9;
+$teal-deep: #357078;
+$blue: #8fb4d8;
+$sky: #6bb4c8;
+$lav: #b6a5e3;
+$purple: #7e6da4;
+$deep: #1e2a45;
+$yellow: #e7c673;
+$coral: #d98c6a;
+$ink: #262626;
+
+$text: #edf1f5;
+$muted: #9aa5b0;
+$faint: #66707c;
+
+$fh: "Nohemi", "Outfit", sans-serif;
+$fb: "Outfit", sans-serif;
+$fm: "JetBrains Mono", monospace;
+
+$ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+@mixin wrap {
+  width: min(1180px, 92%);
+  margin-inline: auto;
+}
+
+@mixin glass {
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.015));
+  border: 1px solid $line;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@mixin tag {
+  font-family: $fm;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
