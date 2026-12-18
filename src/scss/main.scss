@@ -1,0 +1,12 @@
+@use "vars";
+@use "core";
+@use "home";
+@use "inner";
+
+.site-shell {
+  padding-top: 0;
+}
+
+main {
+  min-height: 60vh;
+}
